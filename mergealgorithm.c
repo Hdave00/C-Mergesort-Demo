@@ -27,6 +27,15 @@ void merge(int arr[], int left, int mid, int right)
     for (int j = 0; j < n2; j++)
         rightArr[j] = arr[mid + 1 + j];
 
+    // printing the merging process, call printArray function as well, cause its just printing conditionally as well.
+    /* What we want to do is, show the left half, start printing from the first index ie 0. Then print untill end index ie, the last element n1-1.
+    and since we dont want to append, we prepend the label using "" */
+    printf("\nMerging:\n");
+    printf("   Left  half: ");
+    printArray(leftArr, 0, n1 - 1, "");
+    printf("   Right half: ");
+    printArray(rightArr, 0, n2 - 1, "");
+
     // merge the temporary arrays back into arr[]
     int i = 0, j = 0, k = left;
 
@@ -59,6 +68,11 @@ void merge(int arr[], int left, int mid, int right)
         j++;
         k++;
     }
+
+    // then print each steps result for N number of steps where N = number of digits provided as arg to command line
+    printf("   Result:     ");
+    printArray(arr, left, right, "");
+    printf("----------------------------\n");
 }
 
 void mergeSort(int arr[], int left, int right)

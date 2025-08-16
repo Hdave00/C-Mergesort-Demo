@@ -1,5 +1,18 @@
 #include <stdio.h>
 
+// function to print each step of array to visualize what going on
+void printArray(int arr[], int start, int end, const char* label)
+{
+    // lets print the array, using label as the var for whats provided as commadn line arg
+    printf("%s [", label);
+    for (int i = start; i <= end; i++)
+    {
+        printf("%d", arr[i]);
+        if (i < end) printf(" ");
+    }
+    printf("]\n");
+}
+
 void merge(int arr[], int left, int mid, int right)
 {
     int n1 = mid - left + 1;

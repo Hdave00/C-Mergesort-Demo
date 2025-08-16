@@ -3,7 +3,7 @@
 // function to print each step of array to visualize what going on
 void printArray(int arr[], int start, int end, const char* label)
 {
-    // lets print the array, using label as the var for whats provided as commadn line arg
+    // lets print the array, using label as the var 
     printf("%s [", label);
     for (int i = start; i <= end; i++)
     {
@@ -69,7 +69,7 @@ void merge(int arr[], int left, int mid, int right)
         k++;
     }
 
-    // then print each steps result for N number of steps where N = number of digits provided as arg to command line
+    // then print each steps result for N number of steps where N = number of digits in main function - 1 ie, 6 - 1
     printf("   Result:     ");
     printArray(arr, left, right, "");
     printf("----------------------------\n");
@@ -90,6 +90,7 @@ void mergeSort(int arr[], int left, int right)
     }
 }
 
+// our main function where we call the mergeSort function
 int main()
 {
     int arr[] = {12, 11, 13, 5, 6, 7};
